@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Application Form</h2>
+    <form>
+        <label for="fname">First Name:</label>
+        <input type="text" name="fname" id="fname" required>
+        <label for="midname">Middle Name:</label>
+        <input type="text" name="midname" id="midname">
+        <label for="lname">Last Name:</label>
+        <input type="text" name="lname" id="lname" required>
+
+        <br><br>
+        <label for="dob">Date of Birth:</label>
+        <input type="date" name="dob" id="dob" required>
+        <label for="age">Age:</label>
+        <input type="number" name="age" id="age" required>
+
+        <br><br>
+        <label for="sex">Sex:</label>
+        <select name="sex" id="sex" required>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+        </select>
+        <label for="mail">Email Address:</label>
+        <input type="email" name="mail" id="mail">
+
+        <br><br>
+        <label>Positions Available:</label>
+        <input type="radio" name="position" id="jd" value="Junior Developer">
+        <label for="jd">Junior Developer</label>
+        <input type="radio" name="position" id="mld" value="Mid-level Developer">
+        <label for="mld">Mid-level Developer</label>
+        <input type="radio" name="position" id="sd" value="Senior Developer">
+        <label for="sd">Senior Developer</label>
+
+        <br><br>
+        <label>Programming Languages</label>
+        <input type="checkbox" name="pl" id="java" value="Java">
+        <label for="java">Java</label>
+        <input type="checkbox" name="pl" id="Js" value="JavaScript">
+        <label for="Js">JavaScript</label>
+        <input type="checkbox" name="pl" id="python" value="Python">
+        <label for="python">Python</label>
+
+        <br><br>
+        <label for="pass">Password:</label>
+        <input type="password" name="password" id="pass" maxlength="8" required>
+        <label for="confirmpass">Confirm Password:</label>
+        <input type="password" name="confirmpass" id="confirmpass" maxlength="8" required>
+
+        <br><br>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+    <hr>
+
+    <form>
+        <h1>Registration Form</h1>
+        <input type="email" placeholder="Username" name="username" required>
+        <br><br><br>
+        <input type="password" placeholder="Password" name="password" maxlength="8" required>
+        <br><br><br>
+        <input type="checkbox" name="agreement" id="agreement" required>
+        <label for="agreement">I agree all the Terms and Conditions.</label>
+        <br><br><br>
+        <input type="submit" value="Login">
+    </form>
+</body>
+</html>
